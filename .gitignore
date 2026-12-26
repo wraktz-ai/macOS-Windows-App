@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+app/
+
+# Personal settings and logs written by the running app
+data/
+settings.json
+settings.json.bad
+log.txt
+taskbar.original
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
